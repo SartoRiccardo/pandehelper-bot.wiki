@@ -1,5 +1,3 @@
-# Tile Capturing System
-
 The original purpose of the bot was to have a way to log all tile captures so they could be easier to check during or after the event.
 
 ## Setting up a Tile Capture channel
