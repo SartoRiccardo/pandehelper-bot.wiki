@@ -1,7 +1,7 @@
 The feature you'll NEED to coordinate Top 3 runs. Gives you an overview of your banners, pings members when it's time to retake them, is extremely flexible and can be used even in non Top 3 runs if needed.
 
 ## Tile Claim Channel
-To use the planner, <u>**you need a Tile Claim channel**</u> for it. If your team has more "sub-teams", each one of them will need its own separate Planner and Tile Claim channels. Please check out how to set up a Tile Claim channel if you haven't already, then come back.
+To use the planner, <u>**you need a Tile Claim channel**</u> for it. If your team has more "sub-teams", each one of them will need its own separate Planner and Tile Claim channels. Please check out [[how to set up a Tile Claim channel|Tile Capturing System]] if you haven't already, then come back.
 
 ## Setting up a Planner
 1. Create a channel, I'll call it `#planner` but it can be named anything you want
