@@ -1,1 +1,4 @@
-Made & maintained by Chime ![Chimata](https://i.imgur.com/e1Dz7ay.png)
+<p align="center">
+  <a href="https://discord.com/api/oauth2/authorize?client_id=1088892665422151710&permissions=8&scope=bot">Invite the Bot</a> | <a href="https://github.com/SartoRiccardo/ct-ticket-tracker/">Github Repo</a><br>
+  Made & maintained by Chime
+</p>
