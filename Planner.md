@@ -11,6 +11,7 @@ To use the planner, <u>**you need a Tile Claim channel**</u> for it. If your tea
     - `tile_claim_channel`: The Tile Capture channel that will be linked to the Planner. The Planner uses it to check tile expiration times.
     - `team_role`: A role every single member of the team has. _In teams with more sub-teams, it's the role specific to the sub-team the Planner is for._
     - `ping_channel`: A channel where the Planner will ping members when it's time to recapture tiles.
+
 If you've done all these steps correctly, it should say _Status: 🟢 ONLINE_ in the Control Panel.
 
 <p align="center">
@@ -89,6 +90,7 @@ Between seasons, if you're using the Planner to track banner decays, you'll want
 Simply use the `/planner overwrite` command with the following parameters:
 1. `planner_channel`: The Planner to add the tiles to
 2. `tile_codes`: The tile codes the Planner should track. This is a list of tiles separated by commas, for example: `AAB,ABC,ABE,FFB,BBC,DBD` will put those 6 tiles in the planner.
+
 `/planner overwrite` will **remove all tiles from the planner and add the new ones**. So it doesn't _add_ new tiles, it _replaces_ them. Hence the name of the command, _overwrite_.
 
 <p align="center">
