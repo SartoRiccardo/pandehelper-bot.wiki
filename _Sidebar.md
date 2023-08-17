@@ -1,2 +1,0 @@
-- ![Discord](https://i.imgur.com/RdJo5Wp.png) [Invite the Bot](https://discord.com/api/oauth2/authorize?client_id=1088892665422151710&permissions=8&scope=bot)
-- ![Github](https://i.imgur.com/fwZlpNd.png) [Github Repo](https://github.com/SartoRiccardo/ct-ticket-tracker/)
