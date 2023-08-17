@@ -35,7 +35,6 @@ As a team leader, you'll want to check what your users are up to. The bot comes 
 - `/tickets tile`: In-depth view of when a specific tile has been captured, and by whom.
 In all 3 commands, the `channel` parameter should be a Tile Capture channel that is being tracked, so you should have used the `/tickets track` command on it beforehand.
 
-
 All these commands require the **Manage Server** permission to be executed, so make sure your team captains (or whoever you want to be able to use these commands) has it enabled.
 
 <p align="center">
