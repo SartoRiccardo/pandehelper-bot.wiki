@@ -1,7 +1,7 @@
 The feature you'll NEED to coordinate Top 3 runs. Gives you an overview of your banners, pings members when it's time to retake them, is extremely flexible and can be used even in non Top 3 runs if needed.
 
-## Tile Claim Channel
-To use the planner, <u>**you need a Tile Claim channel**</u> for it. If your team has more "sub-teams", each one of them will need its own separate Planner and Tile Claim channels. Please check out [[how to set up a Tile Claim channel|Tile Capturing System]] if you haven't already, then come back.
+## Tile Capture Channel
+To use the planner, <u>**you need a Tile Capture channel**</u> for it. If your team has more "sub-teams", each one of them will need its own separate Planner and Tile Claim channels. Please check out [[how to set up a Tile Capture channel|Tile Capturing System]] if you haven't already, then come back.
 
 ## Setting up a Planner
 1. Create a channel, I'll call it `#planner` but it can be named anything you want
@@ -18,7 +18,18 @@ If you've done all these steps correctly, it should say _Status: 🟢 ONLINE_ in
   <img width="700" src="https://i.imgur.com/TYc6s7g.gif">
 </p>
 
-**Note:** Tiles <u>will not show up in the Planner</u> until they have been captured at least once during the current CT. This means someone has to log them at least once in the Tile Capture channel linked to the Planner.
+Tiles <u>will not show up in the Planner</u> until they have been captured at least once during the current CT. This means someone has to log them at least once in the Tile Capture channel linked to the Planner.
+
+## Tile Claiming
+For Top 3 runs, you'll want to coordinate beforehand who's gonna refresh which banner, you can do this with users "reserving" tiles for later. Users can do this via the dropdown menu at the bottom of the planner, where they can claim and unclaim tiles to signify they'll be available to refresh them once they expire.
+
+<p align="center">
+  <img width="700" src="https://i.imgur.com/oayUrvr.gif">
+</p>
+
+**Do not confuse this with the Tile Capturing channel!** The tile capturing channel is for registering tile captures, this feature is merely a way to coordinate who's gonna take which banner within the team.
+
+*This feature might be overkill for non Top 3 runs.*
 
 ## Ping Reminders
 <u>If the planner is 🟢 ONLINE</u>, it will ping members when tiles are about to expire. _Note that this feature is intended for Top 3 runs, where every eco tick matters, so for more casual teams it might be better to turn off this feature as it can get very annoying._
@@ -27,7 +38,7 @@ If a tile has been claimed by somebody, they will be reminded to start that tile
 
 If the tile has **NOT** been claimed by somebody, the Planner will ping all members of the teams who still have tickets left to use up to 2 hours before, and will continue pinging the team at 30 minute intervals until it's either claimed or the tile expires.
 
-Once the tile finally expires, the Planner will send a final ping reminding either the claimer or the members with tickets that it's time to capture it. The bot's ping can be delayed by up to 5 seconds, giving plenty of time to recapture the tile and avoiding messing up the eco tick.
+Once the tile finally expires, the Planner will send a final ping reminding either the claimer or the members with tickets that it's time to capture it. The bot's ping can be delayed by up to 5 seconds, giving plenty of time to recapture the tile and avoiding messing up the eco tick. It will <u>never</u> ping before the last eco tick has passed.
 
 <p align="center">
   <img width="700" src="https://i.imgur.com/4XEc0n1.gif">
