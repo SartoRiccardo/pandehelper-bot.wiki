@@ -59,13 +59,6 @@ The **Turn On/Off** button switches the planner's pings on and off, respectively
 
 Offline mode is useful if you have a more casual team and don't care about getting 100% uptime on your banners, but still want an overview present so you can quickly tell which banners are stale, instead of looking all over the map for them.
 
-### Clear Planner
-This button clears the planner and makes it ignore tiles captured before the button was pressed. It will **not** reset which tiles are tracked by the planner. For that, see [Add and Remove Tiles](#add-and-remove-tiles) or [Adding multiple tiles at once](#adding-multiple-tiles-at-once).
-
-<p align="center">
-  <img width="700" src="https://i.imgur.com/gYGqIvl.gif">
-</p>
-
 ### Edit Tile Expiry
 If a member forgets to log a tile, or logged it later, the capture time in the Planner will be wrong, since it doesn't get that data from the game but relies on the members to be diligent and use it correctly. In case this happens, you can press this button, type the tile code and the time until its rate expires **exactly as seen in-game**. Only type hours and minutes, for example if a tile expires in 10 hours and 30 minutes you should write `10:30`.
 
