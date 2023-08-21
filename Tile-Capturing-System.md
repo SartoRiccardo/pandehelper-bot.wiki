@@ -1,6 +1,6 @@
 The original purpose of the bot was to have a way to log all tile captures so they could be easier to check during or after the event.
 
-## Setting up a Tile Capture channel
+# Setting up a Tile Capture channel
 
 1. Create a new channel, let's name it `#tile-claim`
 2. Execute the command `/tickets track channel:#tile-claim`
@@ -11,7 +11,7 @@ The channel is now tracked as a Tile Capture channel!
   <img width="700" src="https://i.imgur.com/7L3MrFP.gif">
 </p>
 
-## Logging tile captures
+# Logging tile captures
 
 This is what your team members should be doing.
 Every time they capture a tile, they should write its code in a tracked channel and react to their own message with the emoji "👍" or "✅".
@@ -22,13 +22,13 @@ Tile captures __are not logged while CT is not active.__ If you try doing some t
   <img width="700" src="https://i.imgur.com/g7pma8I.gif">
 </p>
 
-### Why do I have to react?
+## Why do I have to react?
 
 > Why do I have to react? to my message? Isn't typing the tile code enough?
 
 This is the tile claiming system Pandemonium uses and the bot was originally made for that team, so that's why it's like this. In Pandemonium, you would type the tile code **when you started the tile**, and react with the emoji once you've claimed it. This way, you could immediately see if someone was actively working on a tile, and you would avoid "tile snipes".
 
-## Checking tile captures
+# Checking tile captures
 
 As a team leader, you'll want to check what your users are up to. The bot comes with the commands:
 - `/tickets view`: General overview of tiles captured in a certain tracked channel
