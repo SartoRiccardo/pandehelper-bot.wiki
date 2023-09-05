@@ -89,6 +89,8 @@ To **remove a tile** from the planner do the same process as before, but <u>leav
 </p>
 
 ### Adding multiple tiles at once
+<u>*⚠️ As of v1.1.0 of the bot, all planners automatically load the current event's banners when it starts, and remove the old ones. Nothing required on your part!*</u>
+
 Between seasons, if you're using the Planner to track banner decays, you'll want to remove the previous 24 banners and add the 24 new ones. This can take very, VERY long if you're using the button, and even longer if you manage multiple teams and Planners. Luckily, **there's a fast way to add tiles in bulk**.
 
 Simply use the `/planner overwrite` command with the following parameters:
