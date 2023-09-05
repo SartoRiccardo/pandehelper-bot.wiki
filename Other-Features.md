@@ -1,4 +1,4 @@
-Pandemonium Helper also comes with ~~a bunch of~~ one other miscellaneous feature to help you in CT!
+Pandemonium Helper also comes with a bunch of other miscellaneous features to help you in CT!
 
 # Leaderboard
 
@@ -11,3 +11,13 @@ You can add the global leaderboard to your server with `/leaderboard add`! Selec
 </p>
 
 Due to technical limitations, the leaderboard has a 5 minute margin of error: meaning if a tile is captured between HH:55 and HH:05 it could render the eco calcs slightly wrong. Use it as an approxximation rather than the Gospel.
+
+# Map Tile Information
+
+## Regular Race Tiles
+
+The bot comes with the `/raceregs` command which lists all Time Attack regular tiles in the map. This helps you coordinate Last Day, since you have to take 36 or more regular tiles as fast as possible, and races are the fastest to get. No more checking 163 manually just to find them!
+
+<p align="center">
+  <img width="700" src="https://i.imgur.com/5ChmVil.png">
+</p>
