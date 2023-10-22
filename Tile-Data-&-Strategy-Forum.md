@@ -6,13 +6,17 @@ The bot helps you get a tile's data on a whim so you don't have to be in-game to
 
 It's as easy as using the `/tile` command and passing it the code. If you're looking for a Relic tile, it also supports passing the relic's name as a parameter, and even some common shortcuts (e.g. `camo_trap`, `ctrap`, `moab_clash`, `clash`).
 
-![Using /tile]()
+<p align="center">
+  <img width="700" src="https://i.imgur.com/rAYT77g.gif">
+</p>
 
 ## Getting a team's spawnlock tiles
 
 The `/spawnlock` command gives you the 3 neighboring tiles next to a team color's spawn. Can be convenient to craft strategies on a whim.
 
-![Using /spawnlock]()
+<p align="center">
+  <img width="700" src="https://i.imgur.com/MpmqmVV.gif">
+</p>
 
 # Tile Strat Forum
 
@@ -22,7 +26,9 @@ The bot can manage a forum where users can post strategies for their tiles. **Th
 
 Simply run `/tilestrat-forum create` and the bot will do everything for you!
 
-![Using /tilestrat-forum create]()
+<p align="center">
+  <img width="700" src="https://i.imgur.com/5kRvmFc.gif">
+</p>
 
 Alternatively, you can use `/tilestrat-forum set` to set an existing forum channel as your Tile Strat forum. Likewise, you can use `/tilestrat-forum unset` to make the bot stop using the current forum channel as the Tile Strat forum.
 
@@ -30,7 +36,9 @@ Alternatively, you can use `/tilestrat-forum set` to set an existing forum chann
 
 Just run `/tilestrat` and pass its tile code! The bot will create a new thread for that tile if it hasn't been made already, and if it already exists it will just point to that. It will also load data from previous events.
 
-![Using /tilestrat]()
+<p align="center">
+  <img width="700" src="https://i.imgur.com/rxCRBpx.gif">
+</p>
 
 **⚠️ Note:** If the bot creates a thread for a tile and nobody sends anything in it, it will get automatically deleted after roughly 3 hours.
 
@@ -38,4 +46,6 @@ Just run `/tilestrat` and pass its tile code! The bot will create a new thread f
 
 You can use `/tilestrat-forum stats` to check how many tiles have been actually logged by your users. Try aiming for 100%!
 
-![Using /tilestrat-forum stats]()
+<p align="center">
+  <img width="700" src="https://i.imgur.com/uVB2lSd.gif">
+</p>
