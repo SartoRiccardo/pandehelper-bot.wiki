@@ -6,6 +6,7 @@ If you want to add the bot to your server, use [this invite link](https://discor
 | ----------------- |
 | [[Tile Capturing System]] |
 | [[Planner]] |
+| [[Tile Data & Strategy Forum]] |
 | [[Other Features]] |
 
 ![Pandemonium Helper banner](https://i.imgur.com/Vgd880q.png)
