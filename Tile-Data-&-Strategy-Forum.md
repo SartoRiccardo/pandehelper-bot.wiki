@@ -22,6 +22,10 @@ The `/spawnlock` command gives you the 3 neighboring tiles next to a team color'
 
 The bot can manage a forum where users can post strategies for their tiles. **The bot should be the only user able to create threads and apply tags**, as other users doing it might mess it up. Each post comes with the embed showing a tile's specs (like `/tile`), and some instructions on how to write a good strategy post.
 
+<p align="center">
+  <img width="700" src="https://i.imgur.com/xE0iQ2l.png">
+</p>
+
 ## Creating a forum
 
 Simply run `/tilestrat-forum create` and the bot will do everything for you!
