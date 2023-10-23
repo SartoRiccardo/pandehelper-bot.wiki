@@ -1,4 +1,4 @@
-***⚠️ Note:** These commands might not be too stable since the way we gather data for them is kind of finnicky. They might break in between important updates. If you want these commands to start working reliably, make sure to let the [Open Data NinjaKiwi API](https://data.ninjakiwi.com/) know that you'd like tile data to be provided by their official API.*
+***⚠️ Note:** These commands might not be too stable since the way we gather data for them is kind of finnicky. They might break in between important updates. If you want these commands to start working reliably, make sure to let the [NinjaKiwi Open Data API](https://data.ninjakiwi.com/) know that you'd like tile data to be provided by their official API.*
 
 The bot helps you get a tile's data on a whim so you don't have to be in-game to check it, and it also helps you manage a tile strategy forum so everyone can find the best possible strategy for each tile.
 
